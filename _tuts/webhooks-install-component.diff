@@ -14,7 +14,7 @@ index 814849c..c394613 100644
 +MESSENGER_TRANSPORT_DSN=doctrine://default?auto_setup=0
 +###< symfony/messenger ###
 diff --git a/composer.json b/composer.json
-index 7a1537a..770f444 100644
+index de47537..9dc26b6 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -24,6 +24,7 @@
@@ -26,15 +26,15 @@ index 7a1537a..770f444 100644
          "symfonycasts/tailwind-bundle": "^0.7.1",
          "twig/extra-bundle": "^2.12|^3.0",
 diff --git a/composer.lock b/composer.lock
-index 6892cf6..8831d2d 100644
+index a1c841e..6b567db 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "fc7b62928cda555a3bd2366d637fc057",
-+    "content-hash": "b979fcc1c8f368496cf3275c0c914f1f",
+-    "content-hash": "a21555066eaccdfd4adad8694d95ea4f",
++    "content-hash": "eb1896fed0f50233de7462ad461ecc6a",
      "packages": [
          {
              "name": "composer/semver",

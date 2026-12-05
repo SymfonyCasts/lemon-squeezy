@@ -58,7 +58,7 @@ index 0000000..692bacc
 +    require dirname(__DIR__).'/vendor/symfony/phpunit-bridge/bin/simple-phpunit.php';
 +}
 diff --git a/composer.json b/composer.json
-index 770f444..dde1637 100644
+index 9dc26b6..ff9cb65 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -32,7 +32,11 @@
@@ -74,15 +74,15 @@ index 770f444..dde1637 100644
          "symfony/web-profiler-bundle": "7.2.*",
          "zenstruck/foundry": "*"
 diff --git a/composer.lock b/composer.lock
-index 8831d2d..55593df 100644
+index 6b567db..e196844 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "b979fcc1c8f368496cf3275c0c914f1f",
-+    "content-hash": "ffa89dbc1c46249fea25c162795abe61",
+-    "content-hash": "eb1896fed0f50233de7462ad461ecc6a",
++    "content-hash": "86996437a9f7b0d28647bd00212fef13",
      "packages": [
          {
              "name": "composer/semver",
